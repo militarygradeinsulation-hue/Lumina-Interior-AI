@@ -1,0 +1,7 @@
+{
+  "name": "Lumina Interior AI",
+  "description": "Professional-grade AI interior design editor that allows users to upload room photos and perform high-accuracy furniture rearrangement, color changes, and stylistic overhauls using Gemini.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

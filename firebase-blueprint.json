@@ -1,0 +1,56 @@
+{
+  "collections": {
+    "users": {
+      "uid": {
+        "type": "string",
+        "constraints": [
+          "primaryKey"
+        ]
+      },
+      "email": {
+        "type": "string"
+      },
+      "displayName": {
+        "type": "string"
+      },
+      "photoURL": {
+        "type": "string"
+      },
+      "createdAt": {
+        "type": "timestamp"
+      }
+    },
+    "projects": {
+      "id": {
+        "type": "string",
+        "constraints": [
+          "primaryKey"
+        ]
+      },
+      "userId": {
+        "type": "string",
+        "constraints": [
+          "index"
+        ]
+      },
+      "name": {
+        "type": "string"
+      },
+      "image": {
+        "type": "string"
+      },
+      "analyzedData": {
+        "type": "object"
+      },
+      "history": {
+        "type": "array"
+      },
+      "createdAt": {
+        "type": "timestamp"
+      },
+      "updatedAt": {
+        "type": "timestamp"
+      }
+    }
+  }
+}
